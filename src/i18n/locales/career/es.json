@@ -1,0 +1,139 @@
+{
+  "summary": "Trabajo como desarrollador de nivel intermedio en sistemas corporativos, con mantenimiento evolutivo y soporte a las operaciones del negocio. Analizo solicitudes, corrijo problemas y entrego mejoras en aplicaciones en producción. Trabajo con C# .NET Core, SQL Server y GeneXus, y tengo experiencia con React, HTML y CSS.",
+  "experience": {
+    "current": "Actualidad",
+    "infogen": {
+      "role": "Desarrollador de nivel intermedio",
+      "text": "Analizo solicitudes, corrijo problemas e implemento mejoras en sistemas que utilizan clientes y equipos internos. También me encargo de las actividades del sector Oficial, que importa versiones y apoya el proceso de entrega. Trabajo con GeneXus, C# .NET Core, SQL Server y Git."
+    },
+    "uceff": {
+      "role": "Soporte técnico y diseñador web institucional",
+      "text": "Preparé Unidades de Aprendizaje, presté soporte técnico inicial y asistí a usuarios internos. También creé y mantuve páginas en HTML para la comunicación institucional de UCEFF."
+    },
+    "brf": {
+      "role": "Joven aprendiz · Gerencia Administrativa",
+      "text": "Colaboré con las tareas del área de Controladuría en el programa de jóvenes aprendices. Preparé oficios, presté apoyo administrativo y organicé los archivos del área."
+    }
+  },
+  "education": {
+    "degree": {
+      "type": "Grado universitario",
+      "title": "Sistemas de Información",
+      "text": "Me gradué en {{completion}}. Mi trabajo final fue InteraMed, una plataforma que consulta interacciones medicamentosas registradas en prospectos profesionales.",
+      "link": "Ver el proyecto InteraMed"
+    },
+    "residency": {
+      "type": "Formación complementaria",
+      "title": "Residencia en TIC — Proyecto Brisa",
+      "text": "Completé la residencia en Tecnologías de la Información y la Comunicación en Unoesc Chapecó."
+    },
+    "highSchool": {
+      "title": "Educación secundaria"
+    }
+  },
+  "courses": {
+    "degree": {
+      "title": "Grado en Sistemas de Información",
+      "text": "Terminé la carrera en el campus de Chapecó. Mi trabajo final fue InteraMed.",
+      "tags": ["Grado universitario"]
+    },
+    "brisa": {
+      "title": "Residencia en TIC — Proyecto Brisa",
+      "text": "Formación complementaria en Tecnologías de la Información y la Comunicación.",
+      "tags": [
+        "TIC"
+      ]
+    },
+    "web": {
+      "title": "Desarrollo de Sistemas Web",
+      "text": "Formación en desarrollo de aplicaciones web.",
+      "tags": [
+        "Desarrollo web"
+      ]
+    },
+    "pcp": {
+      "title": "Asistente de Planificación y Control de Producción",
+      "text": "Formación en rutinas de planificación y control de la producción.",
+      "tags": [
+        "Planificación",
+        "Control de producción"
+      ]
+    },
+    "informatics": {
+      "title": "Informática Avanzada",
+      "text": "Formación complementaria en informática de nivel avanzado.",
+      "tags": [
+        "Informática"
+      ]
+    }
+  },
+  "skills": {
+    "development": {
+      "title": "Desarrollo",
+      "items": [
+        "C# .NET Core",
+        "GeneXus",
+        "API",
+        "Lógica de negocio",
+        "Mantenimiento evolutivo"
+      ]
+    },
+    "frontend": {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Bootstrap"
+      ]
+    },
+    "backend": {
+      "title": "Backend",
+      "items": [
+        "Python (FastAPI)",
+        "PHP (CodeIgniter 4 y POO)"
+      ]
+    },
+    "database": {
+      "title": "Bases de datos",
+      "items": [
+        "SQL Server",
+        "PostgreSQL",
+        "Supabase",
+        "MySQL",
+        "Consultas SQL",
+        "Análisis y actualización de datos"
+      ]
+    },
+    "data": {
+      "title": "Datos e IA",
+      "items": [
+        "Streamlit",
+        "Modelos predictivos (MLP y Naive Bayes)",
+        "Google Gemini",
+        "Selenium",
+        "OCR"
+      ]
+    },
+    "tools": {
+      "title": "Herramientas y procesos",
+      "items": [
+        "Git",
+        "GitHub",
+        "Control de versiones",
+        "Análisis de solicitudes",
+        "Vercel",
+        "Postman",
+        "Insomnia",
+        "Figma",
+        "Canva",
+        "Trello"
+      ]
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "interamed": {
+    "title": "InteraMed — consulta de interacciones medicamentosas",
+    "summary": "Construí mi trabajo final para consultar interacciones descritas en prospectos profesionales de Anvisa. La base reúne {{interactionCards}} fichas de interacción y {{generalSummaries}} resúmenes generales. La evaluación clínica corresponde a un profesional de la salud.",
+    "overview": "Desarrollé InteraMed como trabajo final de Sistemas de Información a partir de los prospectos profesionales de Anvisa. La consulta individual presenta resúmenes y fichas de interacción. La consulta de combinaciones revisa cada par en ambos sentidos y conserva el acceso a los fragmentos originales.",
+    "scope": "La aplicación se limita a consultar la información de los prospectos. La clasificación de la gravedad clínica y la orientación sobre medicamentos corresponden a profesionales de la salud.",
+    "tags": [],
+    "features": [
+      "Consultar un medicamento con un resumen general y fichas de interacción paginadas.",
+      "Seleccionar varios medicamentos y revisar todos los pares en ambos sentidos.",
+      "Consultar evidencias textuales y acceder a los fragmentos originales de los prospectos.",
+      "Leer los resúmenes originales y las versiones en lenguaje sencillo.",
+      "Identificar datos ausentes, pendientes, revisiones y fallos mediante estados explícitos.",
+      "Buscar con sugerencias y navegar por las opciones con el teclado.",
+      "Usar la interfaz adaptable en modo claro u oscuro."
+    ],
+    "decisions": [
+      {
+        "label": "Procesamiento fuera de la consulta",
+        "text": "Separé la recolección, la lectura de PDF, la extracción y la generación de resúmenes de la consulta en línea. Selenium recopila los datos de Anvisa y el OCR selectivo lee los PDF. La identificación utiliza nombres, principios activos, sales y equivalencias."
+      },
+      {
+        "label": "API de solo lectura",
+        "text": "Usé FastAPI y Pydantic para el servicio de consulta. Las consultas parametrizadas y el grupo de conexiones centralizan el acceso a la base, mientras que la API ofrece operaciones de lectura."
+      },
+      {
+        "label": "Modelo relacional",
+        "text": "Organicé los datos en {{schemaTables}} tablas y {{schemaFields}} campos en PostgreSQL de Supabase. Los disparadores refuerzan la coherencia entre registros."
+      },
+      {
+        "label": "Interfaz estática",
+        "text": "Publiqué en Vercel la compilación estática del frontend de Next.js. El navegador carga la interfaz y consulta los datos mediante la API."
+      },
+      {
+        "label": "Validación en una base aislada",
+        "text": "La integración continua crea el esquema en una instancia aislada de PostgreSQL y valida la disponibilidad, las sugerencias, las consultas y el comportamiento de CORS."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Next.js 16, React 19 y TypeScript",
+        "text": "Interfaz, navegación e integración tipada con la API."
+      },
+      {
+        "label": "Tailwind CSS 4 y shadcn/ui",
+        "text": "Estilos y componentes de la interfaz adaptable."
+      },
+      {
+        "label": "Python, FastAPI y Pydantic",
+        "text": "Procesamiento de datos y API de consulta."
+      },
+      {
+        "label": "PostgreSQL y Supabase",
+        "text": "Almacenamiento y reglas de coherencia de datos."
+      },
+      {
+        "label": "Selenium y OCR",
+        "text": "Recolección de prospectos y lectura selectiva de PDF."
+      },
+      {
+        "label": "Vercel",
+        "text": "Alojamiento del frontend estático."
+      }
+    ]
+  },
+  "agente-preditivo-credito": {
+    "title": "Agente Predictivo Especialista — riesgo crediticio con IA",
+    "summary": "Desarrollé con Gabriel W. un sistema que estima el riesgo de impago con datos de UCI Credit Card. Gemini ayuda a explicar resultados y a responder preguntas sobre el conjunto de datos.",
+    "overview": "Desarrollé este sistema con Gabriel W. para estimar el riesgo de impago de clientes de crédito a partir del conjunto UCI Credit Card. La interfaz presenta las predicciones y permite preguntar por los datos con apoyo de Gemini.",
+    "tags": [
+      "Aprendizaje automático"
+    ],
+    "features": [
+      "Consultar una predicción de riesgo individual.",
+      "Ejecutar predicciones por lote y consultar el riesgo medio de impago.",
+      "Hacer preguntas sobre la base de datos con apoyo de Gemini.",
+      "Consultar y probar las operaciones en la documentación interactiva de la API."
+    ],
+    "decisions": [
+      {
+        "label": "Comparación de modelos",
+        "text": "Preparamos los datos y comparamos modelos, entre ellos Naive Bayes. Elegimos una red neuronal MLP guardada en un archivo .pkl para realizar las predicciones."
+      },
+      {
+        "label": "API e interfaz separadas",
+        "text": "FastAPI reúne las rutas /health, /features, /predict, /predict-batch y /dataset-question. Streamlit organiza la predicción y las preguntas sobre los datos."
+      },
+      {
+        "label": "Configuración del entorno",
+        "text": "Usamos variables de entorno para configurar la aplicación y la integración con Gemini."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Python y FastAPI",
+        "text": "Preparación de datos y operaciones de la API."
+      },
+      {
+        "label": "Streamlit",
+        "text": "Interfaz de predicción individual, de predicción por lotes y de preguntas sobre la base."
+      },
+      {
+        "label": "MLP y Naive Bayes",
+        "text": "Modelos comparados durante el análisis predictivo, con la MLP elegida para la aplicación."
+      },
+      {
+        "label": "Google Gemini",
+        "text": "Apoyo para explicar resultados y responder preguntas sobre los datos."
+      }
+    ]
+  },
+  "agendamento-quadras": {
+    "title": "Reserva de Canchas — sistema de reservas deportivas",
+    "summary": "Creé una aplicación web para reservar canchas y gestionar usuarios, tipos de cancha y horarios disponibles.",
+    "overview": "Creé una aplicación web para administrar reservas de canchas deportivas y consultar horarios disponibles. Reúne usuarios, canchas y tipos de cancha, con perfiles de administrador y de usuario.",
+    "tags": [],
+    "features": [
+      "Registrarse mediante el formulario público e iniciar o cerrar sesión.",
+      "Usar perfiles de administrador o de usuario con rutas protegidas.",
+      "Crear, editar y eliminar usuarios, canchas y tipos de cancha.",
+      "Vincular las canchas con sus tipos y consultar horarios disponibles."
+    ],
+    "decisions": [
+      {
+        "label": "Estructura MVC",
+        "text": "Usé CodeIgniter 4 para separar rutas y controladores, persistencia y páginas de la interfaz. Esta organización estructura las operaciones de registro y reserva."
+      },
+      {
+        "label": "Registros relacionales",
+        "text": "Usé PostgreSQL para guardar los registros y representar la relación entre canchas y tipos de cancha."
+      },
+      {
+        "label": "Entorno y acceso",
+        "text": "El archivo .env almacena la configuración del entorno. Las sesiones y los perfiles organizan el inicio de sesión y las rutas protegidas."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Lógica del servidor."
+      },
+      {
+        "label": "CodeIgniter 4",
+        "text": "Estructura MVC y organización de las rutas de la aplicación."
+      },
+      {
+        "label": "PostgreSQL",
+        "text": "Almacenamiento de los registros y de las relaciones."
+      }
+    ]
+  },
+  "login-php-poo": {
+    "title": "Sistema de Inicio de Sesión — autenticación con PHP y POO",
+    "summary": "Implementé el registro, la autenticación y la gestión de sesiones en un trabajo de Programación III en Unoesc.",
+    "overview": "Implementé este sistema de inicio de sesión en la asignatura Programación III de Unoesc. El proyecto aplica la programación orientada a objetos en PHP al registro y a la autenticación.",
+    "tags": [
+      "Programación orientada a objetos",
+      "Sesiones y cookies"
+    ],
+    "features": [
+      "Registrar cuentas y autenticar usuarios.",
+      "Abrir el panel después del inicio de sesión.",
+      "Recordar la dirección de correo electrónico mediante cookies.",
+      "Mantener el estado de autenticación en una sesión."
+    ],
+    "decisions": [
+      {
+        "label": "Programación orientada a objetos",
+        "text": "Usé PHP orientado a objetos para aplicar el contenido de la asignatura al registro y a la autenticación."
+      },
+      {
+        "label": "Sesión y preferencia de correo",
+        "text": "La sesión mantiene el estado de autenticación. La cookie guarda el correo para rellenar el campo cuando la persona vuelve al formulario."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Registro, autenticación y panel después del inicio de sesión."
+      },
+      {
+        "label": "Programación orientada a objetos",
+        "text": "Organización del código según los conceptos trabajados en la asignatura."
+      },
+      {
+        "label": "Sesiones y cookies",
+        "text": "Estado de autenticación y opción de recordar el correo."
+      }
+    ]
+  },
+  "checksmart": {
+    "title": "CheckSmart — gestión de listas operativas",
+    "summary": "Estoy desarrollando CheckSmart para empresas que todavía gestionan tareas y listas de verificación en papel o de manera informal.",
+    "tags": [],
+    "features": [],
+    "decisions": [
+      {
+        "label": "Jerarquía operativa",
+        "text": "Organizo las unidades, áreas y usuarios dentro de cada empresa. Esta jerarquía da contexto a las listas de verificación, las ejecuciones y las auditorías que pueden generar acciones correctivas."
+      }
+    ],
+    "technologies": [],
+    "overview": "CheckSmart es un SaaS en desarrollo para organizar listas de verificación operativas. La estructura parte de la empresa, sigue por unidades, áreas y usuarios y continúa con listas de verificación, ejecuciones, auditorías y acciones correctivas."
+  },
+  "landing-page-barbearia": {
+    "title": "Landing page para barbería",
+    "summary": "Espacio reservado para una demostración de landing page.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  },
+  "site-institucional-clinica": {
+    "title": "Sitio institucional para clínica",
+    "summary": "Espacio reservado para una demostración de sitio institucional.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  }
+}

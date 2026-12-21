@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "roles": [
+      "Full Stack Developer",
+      "Website and Landing Page Developer",
+      ".NET and React Developer"
+    ],
+    "quote": "Request a quote",
+    "projects": "View projects",
+    "social": "Profiles and contact",
+    "whatsappMessage": "Hi Maicon! I saw your portfolio and would like a quote for a website."
+  },
+  "highlights": {
+    "label": "Profile highlights",
+    "production": {
+      "title": "Working on production systems",
+      "text": "I work as a Mid-Level Developer at Infogen Sistemas with C# .NET Core, SQL Server, and GeneXus."
+    },
+    "delivery": {
+      "title": "From design to launch",
+      "text": "I design the interface, build the project, handle publication, and make adjustments after delivery."
+    },
+    "degree": {
+      "title": "Degree in Information Systems",
+      "text": "I completed my degree with InteraMed, a capstone project built with Next.js, FastAPI, and PostgreSQL."
+    }
+  },
+  "about": {
+    "label": "About me",
+    "title": "I build websites and work on production systems",
+    "intro": "My work spans institutional websites and improvements to business applications.",
+    "body": "I began working on the web in 2023, building and maintaining institutional pages at UCEFF. At Infogen Sistemas, I now analyze requests, resolve issues, and improve applications used by clients and internal teams. I have a degree in Information Systems and also build projects with React, Next.js, Python, and PostgreSQL.",
+    "link": "View my profile and résumé"
+  },
+  "services": {
+    "label": "Services",
+    "title": "I build what your business needs",
+    "intro": "I can create a page for a campaign, build your company website, or develop a system to organize your team’s work.",
+    "landing": {
+      "title": "Landing pages",
+      "text": "I create a focused page for an offer or service and give visitors a clear way to get in touch.",
+      "included": [
+        "Layout for phones and computers",
+        "WhatsApp button or contact form",
+        "Publication under your company’s domain"
+      ]
+    },
+    "sites": {
+      "title": "Business websites",
+      "text": "I present your company, its services, and the information customers need before they get in touch.",
+      "included": [
+        "Company and service pages",
+        "Contact details and location",
+        "Domain and hosting setup"
+      ]
+    },
+    "systems": {
+      "title": "Custom applications",
+      "text": "I build tools for your company’s day-to-day work, such as managing bookings, records, or checklists.",
+      "included": [
+        "Workflow review and project scope",
+        "Interface, business rules, and data storage",
+        "Deployment and post-delivery adjustments"
+      ]
+    }
+  },
+  "experience": {
+    "label": "Experience",
+    "title": "My professional background",
+    "intro": "I started in administrative support, moved into technical support and web development, and now work on business systems.",
+    "link": "View my full career history"
+  },
+  "projects": {
+    "label": "Projects",
+    "title": "Featured projects",
+    "intro": "Explore web applications, data projects, and work from my degree.",
+    "filters": "Filter projects by category",
+    "categories": {
+      "all": "All",
+      "sites": "Websites & Landing Pages",
+      "systems": "Web Applications",
+      "data": "Data & AI",
+      "academic": "Academic"
+    },
+    "status": {
+      "public": "Public",
+      "private": "Private",
+      "development": "In development"
+    },
+    "visit": "Open project",
+    "code": "View code",
+    "details": "View details",
+    "library": "Explore the full library",
+    "empty": "I haven’t published any projects in this category yet."
+  },
+  "education": {
+    "label": "Education",
+    "title": "Academic and professional education",
+    "intro": "I completed my degree in Information Systems and an ICT residency.",
+    "complete": "Completed",
+    "hours": "{{count}} h"
+  },
+  "credentials": {
+    "title": "Courses & credentials",
+    "intro": "The course hours shown below include the ICT residency.",
+    "courses": "Additional programs",
+    "hours": "Hours of training",
+    "certificate": "View certificate"
+  },
+  "testimonials": {
+    "label": "People I’ve worked with",
+    "title": "Testimonials and recommendations",
+    "intro": "Read what people who have worked with me had to say.",
+    "link": "Read the full letter"
+  },
+  "contact": {
+    "label": "Contact",
+    "title": "Let’s talk",
+    "intro": "Tell me what your business needs on WhatsApp. I’ll reply with a proposal covering scope, timing, and price.",
+    "email": "Email"
+  },
+  "carousel": {
+    "group": "Group {{current}} of {{total}}",
+    "previous": "Previous group",
+    "next": "Next group",
+    "previousTestimonial": "Previous testimonial",
+    "nextTestimonial": "Next testimonial"
+  }
+}

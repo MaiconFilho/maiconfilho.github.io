@@ -1,0 +1,221 @@
+{
+  "interamed": {
+    "title": "InteraMed — drug interaction lookup",
+    "summary": "I built my capstone to look up interactions described in Anvisa’s professional drug leaflets. It contains {{interactionCards}} interaction cards and {{generalSummaries}} general summaries. Clinical assessment is the responsibility of a qualified professional.",
+    "overview": "I built InteraMed as my Information Systems capstone using Anvisa’s professional drug leaflets. An individual lookup presents summaries and interaction cards. A combination lookup reviews each pair in both directions and keeps the source excerpts available.",
+    "scope": "The application provides a lookup of leaflet information. Clinical severity assessment and medication guidance are the responsibility of qualified professionals.",
+    "tags": [],
+    "features": [
+      "Look up one medication and read its general summary and paginated interaction cards.",
+      "Select multiple medications and review every pair in both directions.",
+      "Read verbatim evidence and access the original leaflet excerpts.",
+      "Read original summaries and plain-language versions.",
+      "Identify missing data, pending records, review states, and failures from explicit interface states.",
+      "Search with suggestions and navigate the options using the keyboard.",
+      "Use the responsive interface in light or dark mode."
+    ],
+    "decisions": [
+      {
+        "label": "Offline preparation",
+        "text": "I separated collection, PDF reading, extraction, and summarization pipelines from online lookup. Selenium collects Anvisa leaflet data and selective OCR reads the PDFs. Identification uses names, active ingredients, salts, and equivalences."
+      },
+      {
+        "label": "Read-only API",
+        "text": "I used FastAPI and Pydantic for the lookup service. Parameterized queries and a connection pool centralize database access, while the API exposes read operations."
+      },
+      {
+        "label": "Relational model",
+        "text": "I organized the data in {{schemaTables}} tables and {{schemaFields}} fields in Supabase PostgreSQL. Database triggers reinforce consistency between records."
+      },
+      {
+        "label": "Static interface",
+        "text": "I deployed the static Next.js frontend build on Vercel. The browser loads the interface and retrieves records through the API."
+      },
+      {
+        "label": "Isolated database validation",
+        "text": "Continuous integration creates the schema in an isolated PostgreSQL instance and validates health checks, suggestions, lookups, and CORS behavior."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Next.js 16, React 19, and TypeScript",
+        "text": "Interface, navigation, and typed API integration."
+      },
+      {
+        "label": "Tailwind CSS 4 and shadcn/ui",
+        "text": "Styling and responsive interface components."
+      },
+      {
+        "label": "Python, FastAPI, and Pydantic",
+        "text": "Processing pipelines and the lookup API."
+      },
+      {
+        "label": "PostgreSQL and Supabase",
+        "text": "Data storage and enforcement of consistency rules."
+      },
+      {
+        "label": "Selenium and OCR",
+        "text": "Leaflet collection and selective PDF reading."
+      },
+      {
+        "label": "Vercel",
+        "text": "Hosting for the static frontend build."
+      }
+    ]
+  },
+  "agente-preditivo-credito": {
+    "title": "Specialist Predictive Agent — AI-assisted credit risk",
+    "summary": "I worked with Gabriel W. to build a system that estimates default risk using UCI Credit Card data. Gemini helps explain its results and answer questions about the dataset.",
+    "overview": "I developed this system with Gabriel W. to estimate credit card default risk from the UCI Credit Card dataset. The interface presents predictions and lets users ask about the data with Gemini’s assistance.",
+    "tags": [
+      "Machine learning"
+    ],
+    "features": [
+      "Get a risk prediction for an individual client.",
+      "Run batch predictions and see the average default risk.",
+      "Ask questions about the dataset with Gemini’s assistance.",
+      "Explore and test operations through the interactive API documentation."
+    ],
+    "decisions": [
+      {
+        "label": "Model comparison",
+        "text": "We prepared the data and compared models, including Naive Bayes. We selected an MLP neural network saved as a .pkl file to run predictions."
+      },
+      {
+        "label": "Separate API and interface",
+        "text": "FastAPI provides the /health, /features, /predict, /predict-batch, and /dataset-question routes. Streamlit organizes prediction workflows and questions about the dataset."
+      },
+      {
+        "label": "Environment configuration",
+        "text": "We use environment variables to configure the application and the Gemini integration."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Python and FastAPI",
+        "text": "Data preparation and API operations."
+      },
+      {
+        "label": "Streamlit",
+        "text": "Interface for individual predictions, batch predictions, and dataset questions."
+      },
+      {
+        "label": "MLP and Naive Bayes",
+        "text": "Models compared during predictive analysis, with the MLP selected for the application."
+      },
+      {
+        "label": "Google Gemini",
+        "text": "Assistance with explaining results and answering questions about the data."
+      }
+    ]
+  },
+  "agendamento-quadras": {
+    "title": "Court Booking — sports reservation system",
+    "summary": "I built a web application for booking sports courts and managing users, court types, and available times.",
+    "overview": "I built a web application to manage sports court bookings and check available times. It brings together users, courts, and court types, with separate administrator and user roles.",
+    "tags": [],
+    "features": [
+      "Register through the public form and sign in or out with session-based access.",
+      "Use administrator or user roles with protected routes.",
+      "Create, edit, and remove users, courts, and court types.",
+      "Link courts to their types and check available times."
+    ],
+    "decisions": [
+      {
+        "label": "MVC structure",
+        "text": "I used CodeIgniter 4 to separate routing and controllers, data persistence, and interface pages. This structure organizes registration and reservation operations."
+      },
+      {
+        "label": "Relational records",
+        "text": "I used PostgreSQL to store records and represent the relationships between courts and court types."
+      },
+      {
+        "label": "Environment and access",
+        "text": "The .env file holds environment configuration. Sessions and roles organize the sign-in flow and protected routes."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Server-side logic."
+      },
+      {
+        "label": "CodeIgniter 4",
+        "text": "MVC structure and application routing."
+      },
+      {
+        "label": "PostgreSQL",
+        "text": "Persistence for records and relationships."
+      }
+    ]
+  },
+  "login-php-poo": {
+    "title": "Login System — object-oriented PHP authentication",
+    "summary": "I implemented account registration, sign-in, and session management for a Programming III assignment at Unoesc.",
+    "overview": "I implemented this sign-in system as a Programming III assignment at Unoesc. It applies object-oriented PHP to account registration and authentication.",
+    "tags": [
+      "Object-oriented programming",
+      "Sessions and cookies"
+    ],
+    "features": [
+      "Register accounts and authenticate users.",
+      "Open the dashboard after signing in.",
+      "Remember the email address using cookies.",
+      "Keep authentication state in a session."
+    ],
+    "decisions": [
+      {
+        "label": "Object-oriented programming",
+        "text": "I used object-oriented PHP to apply the course material to registration and authentication."
+      },
+      {
+        "label": "Session and email preference",
+        "text": "The session maintains authentication state. A cookie stores the email address to fill in the field when the user returns to the form."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Registration, authentication, and the dashboard after sign-in."
+      },
+      {
+        "label": "Object-oriented programming",
+        "text": "Code organization around the concepts practiced in the course."
+      },
+      {
+        "label": "Sessions and cookies",
+        "text": "Sign-in state and the remember-email option."
+      }
+    ]
+  },
+  "checksmart": {
+    "title": "CheckSmart — operational checklist management",
+    "summary": "I’m building CheckSmart for businesses that still manage tasks and checklists on paper or through informal processes.",
+    "tags": [],
+    "features": [],
+    "decisions": [
+      {
+        "label": "Operational hierarchy",
+        "text": "I organize locations, departments, and users under each company. This hierarchy gives context to checklists, runs, and audits that can lead to corrective actions."
+      }
+    ],
+    "technologies": [],
+    "overview": "CheckSmart is a SaaS project in development for managing operational checklists. The structure starts with a company, then its locations, departments, and users, followed by checklists, runs, audits, and corrective actions."
+  },
+  "landing-page-barbearia": {
+    "title": "Barbershop landing page",
+    "summary": "Reserved for a sample landing page.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  },
+  "site-institucional-clinica": {
+    "title": "Clinic website",
+    "summary": "Reserved for a sample business website.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  }
+}

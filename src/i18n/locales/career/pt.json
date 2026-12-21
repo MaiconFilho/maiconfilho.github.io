@@ -1,0 +1,139 @@
+{
+  "summary": "Atuo como Desenvolvedor Pleno em sistemas corporativos, com manutenção evolutiva e suporte técnico a rotinas de negócio. Analiso demandas, corrijo problemas e implemento melhorias em aplicações em produção. Trabalho com C# .NET Core, SQL Server e GeneXus, e tenho experiência com React, HTML e CSS.",
+  "experience": {
+    "current": "Atual",
+    "infogen": {
+      "role": "Desenvolvedor Pleno",
+      "text": "Analiso solicitações, corrijo problemas e implemento melhorias em sistemas usados por clientes e áreas internas. Também respondo pelas atividades do setor Oficial, que importa versões e apoia o fluxo de entrega. Trabalho com GeneXus, C# .NET Core, SQL Server e Git."
+    },
+    "uceff": {
+      "role": "Suporte Técnico e Web Designer Institucional",
+      "text": "Preparei Unidades de Aprendizagem, fiz o atendimento técnico inicial e apoiei usuários internos. Também criei e mantive páginas em HTML para a comunicação institucional da UCEFF."
+    },
+    "brf": {
+      "role": "Menor Aprendiz · Gerência Administrativa",
+      "text": "Apoiei as rotinas da Controladoria no Programa Menor Aprendiz. Emissão de ofícios, apoio administrativo e organização dos arquivos da área faziam parte do meu trabalho."
+    }
+  },
+  "education": {
+    "degree": {
+      "type": "Bacharelado",
+      "title": "Sistemas de Informação",
+      "text": "Concluí a graduação em {{completion}}. Meu TCC foi o InteraMed, uma plataforma de consulta a interações medicamentosas registradas em bulas profissionais.",
+      "link": "Ver o projeto InteraMed"
+    },
+    "residency": {
+      "type": "Formação complementar",
+      "title": "Residência em TIC — Projeto Brisa",
+      "text": "Concluí a residência em Tecnologia da Informação e Comunicação na Unoesc Chapecó."
+    },
+    "highSchool": {
+      "title": "Ensino Médio"
+    }
+  },
+  "courses": {
+    "degree": {
+      "title": "Bacharelado em Sistemas de Informação",
+      "text": "Concluí a graduação no campus de Chapecó. Meu trabalho de conclusão foi o InteraMed.",
+      "tags": ["Bacharelado"]
+    },
+    "brisa": {
+      "title": "Residência em TIC — Projeto Brisa",
+      "text": "Formação complementar em Tecnologia da Informação e Comunicação.",
+      "tags": [
+        "TIC"
+      ]
+    },
+    "web": {
+      "title": "Desenvolvimento de Sistemas Web",
+      "text": "Formação em desenvolvimento de aplicações para a web.",
+      "tags": [
+        "Desenvolvimento web"
+      ]
+    },
+    "pcp": {
+      "title": "Assistente de Planejamento e Controle de Produção",
+      "text": "Formação em rotinas de planejamento e controle de produção.",
+      "tags": [
+        "Planejamento",
+        "Controle de produção"
+      ]
+    },
+    "informatics": {
+      "title": "Informática Avançada",
+      "text": "Formação complementar em informática de nível avançado.",
+      "tags": [
+        "Informática"
+      ]
+    }
+  },
+  "skills": {
+    "development": {
+      "title": "Desenvolvimento",
+      "items": [
+        "C# .NET Core",
+        "GeneXus",
+        "APIs",
+        "Lógica de negócio",
+        "Manutenção evolutiva"
+      ]
+    },
+    "frontend": {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Bootstrap"
+      ]
+    },
+    "backend": {
+      "title": "Backend",
+      "items": [
+        "Python (FastAPI)",
+        "PHP (CodeIgniter 4 e POO)"
+      ]
+    },
+    "database": {
+      "title": "Bancos de dados",
+      "items": [
+        "SQL Server",
+        "PostgreSQL",
+        "Supabase",
+        "MySQL",
+        "Consultas SQL",
+        "Análise e atualização de dados"
+      ]
+    },
+    "data": {
+      "title": "Dados & IA",
+      "items": [
+        "Streamlit",
+        "Modelos preditivos (MLP e Naive Bayes)",
+        "Google Gemini",
+        "Selenium",
+        "OCR"
+      ]
+    },
+    "tools": {
+      "title": "Ferramentas e processo",
+      "items": [
+        "Git",
+        "GitHub",
+        "Versionamento",
+        "Análise de demandas",
+        "Vercel",
+        "Postman",
+        "Insomnia",
+        "Figma",
+        "Canva",
+        "Trello"
+      ]
+    }
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "interamed": {
+    "title": "InteraMed — consulta de interações medicamentosas",
+    "summary": "Construí meu TCC para consultar interações descritas nas bulas profissionais da Anvisa. A base reúne {{interactionCards}} cards de interação e {{generalSummaries}} resumos gerais. A avaliação clínica cabe ao profissional de saúde.",
+    "overview": "No meu TCC em Sistemas de Informação, desenvolvi o InteraMed a partir das bulas profissionais da Anvisa. A consulta individual organiza o conteúdo em resumos e cards. A busca por combinações analisa cada par nos dois sentidos e preserva o acesso aos trechos originais.",
+    "scope": "A ferramenta se limita à consulta de informações das bulas. A classificação da gravidade clínica e a orientação sobre medicamentos cabem a profissionais de saúde.",
+    "tags": [],
+    "features": [
+      "Consultar um medicamento com resumo geral, cards de interação e paginação.",
+      "Selecionar vários medicamentos e analisar todos os pares nos dois sentidos.",
+      "Consultar evidências literais e acessar os trechos originais das bulas.",
+      "Ler resumos originais e versões em linguagem simples.",
+      "Identificar dados ausentes, pendências, revisões e falhas pelos estados exibidos na interface.",
+      "Pesquisar com sugestões e navegar pelas opções usando o teclado.",
+      "Consultar a plataforma em uma interface responsiva com temas claro e escuro."
+    ],
+    "decisions": [
+      {
+        "label": "Preparação fora da consulta",
+        "text": "Separei os pipelines de coleta, leitura de PDF, extração e geração de resumos da consulta online. A coleta usa Selenium no Bulário da Anvisa e a leitura usa OCR seletivo. A identificação considera nomes, princípios ativos, sais e equivalências."
+      },
+      {
+        "label": "API somente leitura",
+        "text": "Usei FastAPI e Pydantic para o serviço de consulta. As consultas parametrizadas e o pool de conexões concentram o acesso ao banco, enquanto a API expõe apenas operações de leitura."
+      },
+      {
+        "label": "Modelo relacional",
+        "text": "Organizei os dados em {{schemaTables}} tabelas e {{schemaFields}} campos no PostgreSQL do Supabase. Triggers reforçam a coerência entre os registros."
+      },
+      {
+        "label": "Interface estática",
+        "text": "Publiquei na Vercel o build estático do frontend em Next.js. O navegador carrega a interface e os dados são consultados pela API."
+      },
+      {
+        "label": "Validação em banco isolado",
+        "text": "Na integração contínua, crio o schema em uma instância PostgreSQL isolada e valido a saúde da API, as sugestões, as consultas e o comportamento de CORS."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Next.js 16, React 19 e TypeScript",
+        "text": "Interface, navegação e integração tipada com a API."
+      },
+      {
+        "label": "Tailwind CSS 4 e shadcn/ui",
+        "text": "Estilos e componentes da interface responsiva."
+      },
+      {
+        "label": "Python, FastAPI e Pydantic",
+        "text": "Pipelines de processamento e API de consulta."
+      },
+      {
+        "label": "PostgreSQL e Supabase",
+        "text": "Persistência das informações e regras de coerência dos dados."
+      },
+      {
+        "label": "Selenium e OCR",
+        "text": "Coleta das bulas e leitura seletiva de PDFs."
+      },
+      {
+        "label": "Vercel",
+        "text": "Hospedagem do build estático do frontend."
+      }
+    ]
+  },
+  "agente-preditivo-credito": {
+    "title": "Agente Preditivo Especialista — risco de crédito com IA",
+    "summary": "Desenvolvi com Gabriel W. um sistema que estima o risco de inadimplência com dados do UCI Credit Card. O Gemini apoia as explicações dos resultados e as respostas a perguntas sobre a base.",
+    "overview": "Desenvolvi este sistema com Gabriel W. para estimar o risco de inadimplência de clientes de crédito com base no conjunto UCI Credit Card. A interface apresenta as previsões e oferece um espaço para perguntar sobre os dados com apoio do Gemini.",
+    "tags": [
+      "Aprendizado de máquina"
+    ],
+    "features": [
+      "Consultar a previsão de risco para um cliente.",
+      "Executar previsões em lote e consultar a média geral de inadimplência.",
+      "Fazer perguntas sobre a base com apoio do Gemini.",
+      "Consultar e testar as operações na documentação interativa da API."
+    ],
+    "decisions": [
+      {
+        "label": "Comparação de modelos",
+        "text": "Preparamos os dados e comparamos modelos, incluindo Naive Bayes. Consolidamos uma rede neural MLP salva em um arquivo .pkl para executar as previsões."
+      },
+      {
+        "label": "API e interface separadas",
+        "text": "O FastAPI reúne as rotas /health, /features, /predict, /predict-batch e /dataset-question. A interface Streamlit organiza os fluxos de predição e as perguntas sobre a base."
+      },
+      {
+        "label": "Configuração por ambiente",
+        "text": "Usamos variáveis de ambiente para configurar o sistema e a integração com o Gemini."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "Python e FastAPI",
+        "text": "Preparação dos dados e operações da API."
+      },
+      {
+        "label": "Streamlit",
+        "text": "Interface de predição individual, em lote e perguntas sobre a base."
+      },
+      {
+        "label": "MLP e Naive Bayes",
+        "text": "Modelos comparados na análise preditiva, com a MLP escolhida para o sistema."
+      },
+      {
+        "label": "Google Gemini",
+        "text": "Apoio à explicação de resultados e a perguntas sobre os dados."
+      }
+    ]
+  },
+  "agendamento-quadras": {
+    "title": "Agendamento de Quadras — sistema de reservas esportivas",
+    "summary": "Criei um sistema web para agendar quadras esportivas, com gestão de usuários, tipos de quadra e horários disponíveis.",
+    "overview": "Criei um sistema web para administrar reservas de quadras esportivas e consultar horários disponíveis. A operação reúne cadastros de usuários, quadras e tipos de quadra, com acessos de administrador e de usuário.",
+    "tags": [],
+    "features": [
+      "Criar uma conta pelo cadastro público e entrar ou sair do sistema com sessão.",
+      "Usar perfis de administrador e de usuário com rotas protegidas.",
+      "Cadastrar, editar e excluir usuários, quadras e tipos de quadra.",
+      "Vincular cada quadra ao seu tipo e consultar horários disponíveis."
+    ],
+    "decisions": [
+      {
+        "label": "Estrutura MVC",
+        "text": "Usei CodeIgniter 4 para separar as rotas e os controladores, a persistência e as páginas da interface. Essa estrutura organiza as operações de cadastro e reserva."
+      },
+      {
+        "label": "Cadastros relacionais",
+        "text": "Usei PostgreSQL para guardar os registros e representar o vínculo entre quadras e tipos de quadra."
+      },
+      {
+        "label": "Ambiente e acesso",
+        "text": "A configuração do ambiente fica no arquivo .env. As sessões e os perfis de acesso organizam o fluxo de entrada e as rotas protegidas."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Lógica executada no servidor."
+      },
+      {
+        "label": "CodeIgniter 4",
+        "text": "Estrutura MVC e organização das rotas da aplicação."
+      },
+      {
+        "label": "PostgreSQL",
+        "text": "Persistência dos cadastros e dos vínculos entre entidades."
+      }
+    ]
+  },
+  "login-php-poo": {
+    "title": "Sistema de Login — autenticação em PHP e POO",
+    "summary": "Implementei cadastro, autenticação e gerenciamento de sessão em um trabalho de Programação III na Unoesc.",
+    "overview": "Implementei este sistema de login como trabalho da disciplina de Programação III na Unoesc. O projeto aplica programação orientada a objetos em PHP a um fluxo de cadastro e autenticação.",
+    "tags": [
+      "Programação orientada a objetos",
+      "Sessões e cookies"
+    ],
+    "features": [
+      "Cadastrar usuários e autenticar o acesso.",
+      "Abrir o painel após entrar no sistema.",
+      "Lembrar o e-mail com cookies.",
+      "Manter o estado de autenticação com sessão."
+    ],
+    "decisions": [
+      {
+        "label": "Programação orientada a objetos",
+        "text": "Estruturei o trabalho em PHP orientado a objetos para aplicar o conteúdo da disciplina ao cadastro e à autenticação."
+      },
+      {
+        "label": "Sessão e preferência de e-mail",
+        "text": "A sessão mantém o estado de autenticação. O cookie armazena o e-mail para preencher o campo quando a pessoa volta ao formulário."
+      }
+    ],
+    "technologies": [
+      {
+        "label": "PHP",
+        "text": "Cadastro, autenticação e exibição do painel após o login."
+      },
+      {
+        "label": "Programação orientada a objetos",
+        "text": "Organização do código em torno dos conceitos trabalhados na disciplina."
+      },
+      {
+        "label": "Sessões e cookies",
+        "text": "Gerenciamento do login e opção de lembrar o e-mail."
+      }
+    ]
+  },
+  "checksmart": {
+    "title": "CheckSmart — gestão de checklists operacionais",
+    "summary": "Estou desenvolvendo o CheckSmart para empresas que ainda controlam tarefas e checklists no papel ou de forma informal.",
+    "tags": [],
+    "features": [],
+    "decisions": [
+      {
+        "label": "Hierarquia operacional",
+        "text": "Organizo unidades, setores e usuários dentro de cada empresa. Essa estrutura dá contexto aos checklists, às execuções e às auditorias que podem gerar ações corretivas."
+      }
+    ],
+    "technologies": [],
+    "overview": "O CheckSmart é um SaaS em desenvolvimento para organizar checklists operacionais. A estrutura começa na empresa, passa por unidades, setores e usuários e segue pelos checklists, execuções, auditorias e ações corretivas."
+  },
+  "landing-page-barbearia": {
+    "title": "Landing page para barbearia",
+    "summary": "Espaço reservado para uma demonstração de landing page.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  },
+  "site-institucional-clinica": {
+    "title": "Site institucional para clínica",
+    "summary": "Espaço reservado para uma demonstração de site institucional.",
+    "tags": [],
+    "features": [],
+    "decisions": [],
+    "technologies": []
+  }
+}

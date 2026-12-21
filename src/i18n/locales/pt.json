@@ -1,0 +1,106 @@
+{
+  "country": "Brasil",
+  "seo": {
+    "homeTitle": "Sites e sistemas sob medida",
+    "imageAlt": "Maicon Filho, sites e sistemas sob medida. Monograma MF em verde-esmeralda."
+  },
+  "nav": {
+    "label": "Navegação principal",
+    "home": "Voltar ao início"
+  },
+  "shell": {
+    "skip": "Pular para o conteúdo",
+    "language": "Idioma",
+    "menu": "Menu",
+    "close": "Fechar painel",
+    "pages": {
+      "services": "Serviços",
+      "about": "Sobre",
+      "experience": "Experiência",
+      "projects": "Projetos",
+      "education": "Formação",
+      "contact": "Contato",
+      "home": "Início",
+      "library": "Biblioteca",
+      "career": "Carreira",
+      "recommendations": "Recomendações"
+    },
+    "copyright": "© {{year}} {{name}}. Todos os direitos reservados.",
+    "backToTop": "Voltar ao topo"
+  },
+  "lab": {
+    "helpLabel": "Sobre {{effect}}",
+    "help": {
+      "sculpture": "O monograma reage ao mouse e ao toque. Ao desligar, aparece a marca estática. Com movimento reduzido, as partículas ficam paradas.",
+      "microinteractions": "Ativa os pequenos deslocamentos e transições dos botões e das setas ao passar o mouse.",
+      "depth": "Desloca as imagens de leve durante a rolagem. Na abertura, a arte também acompanha o movimento do mouse.",
+      "constellation": "Exibe a rede de pontos e linhas ao fundo. Com as animações pausadas, a rede fica estática."
+    },
+    "title": "Laboratório de experiência",
+    "palettes": "Paletas",
+    "presets": {
+      "original": "Original",
+      "ocean": "Oceano",
+      "ember": "Brasa",
+      "forest": "Floresta"
+    },
+    "appearance": "Aparência",
+    "primary": "Cor principal",
+    "secondary": "Cor secundária",
+    "radius": "Arredondamento",
+    "motion": "Intensidade do movimento",
+    "interactions": "Interações",
+    "sculpture": "Escultura 3D interativa",
+    "microinteractions": "Microinterações",
+    "depth": "Profundidade das seções",
+    "constellation": "Constelação de fundo",
+    "reset": "Restaurar padrão",
+    "copy": "Copiar configuração",
+    "copied": "Configuração copiada.",
+    "copyManually": "Selecione e copie o JSON abaixo.",
+    "configuration": "Configuração do LAB em JSON"
+  },
+  "accessibility": {
+    "title": "Acessibilidade",
+    "typography": "Tipografia",
+    "textSize": "Tamanho do texto",
+    "lineHeight": "Espaçamento entre linhas",
+    "letterSpacing": "Espaçamento entre letras",
+    "display": "Exibição",
+    "readableFont": "Fonte mais legível",
+    "highContrast": "Alto contraste",
+    "highlightLinks": "Destacar links",
+    "largeCursor": "Cursor grande",
+    "strongFocus": "Foco reforçado",
+    "pauseMotion": "Pausar animações",
+    "readAloud": "Ler página em voz alta",
+    "stopReading": "Parar leitura",
+    "speechUnavailable": "A leitura em voz alta não está disponível neste navegador.",
+    "speechError": "Não foi possível iniciar ou continuar a leitura."
+  },
+  "pages": {
+    "home": {
+      "description": "Sou desenvolvedor formado em Sistemas de Informação. Crio o que sua empresa precisa, de um site a um sistema sob medida."
+    },
+    "library": {
+      "title": "Biblioteca",
+      "description": "Projetos que desenvolvi e cursos que fazem parte da minha formação."
+    },
+    "career": {
+      "title": "Carreira",
+      "description": "Minha trajetória profissional, formação e competências técnicas."
+    },
+    "project": {
+      "title": "Projeto",
+      "description": "Visão geral, imagens e decisões de arquitetura."
+    },
+    "recommendations": {
+      "title": "Recomendações",
+      "description": "Cartas completas de pessoas que acompanharam meu trabalho."
+    },
+    "notFound": {
+      "title": "Página não encontrada",
+      "description": "Verifique o endereço ou volte ao início."
+    }
+  }
+}

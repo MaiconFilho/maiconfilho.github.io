@@ -1,0 +1,129 @@
+{
+  "hero": {
+    "roles": [
+      "Desarrollador Full Stack",
+      "Desarrollador de Sitios y Landing Pages",
+      "Desarrollador .NET y React"
+    ],
+    "quote": "Pedir presupuesto",
+    "projects": "Ver proyectos",
+    "social": "Perfiles y contacto",
+    "whatsappMessage": "¡Hola, Maicon! Vi tu portafolio y quisiera un presupuesto para un sitio web."
+  },
+  "highlights": {
+    "label": "Aspectos destacados",
+    "production": {
+      "title": "Sistemas en producción",
+      "text": "Trabajo como desarrollador de nivel intermedio en Infogen Sistemas con C# .NET Core, SQL Server y GeneXus."
+    },
+    "delivery": {
+      "title": "Del diseño a la publicación",
+      "text": "Diseño la interfaz, desarrollo el proyecto y me encargo de publicarlo y ajustarlo después de la entrega."
+    },
+    "degree": {
+      "title": "Formación en Sistemas de Información",
+      "text": "Terminé la carrera con InteraMed, mi trabajo final con Next.js, FastAPI y PostgreSQL."
+    }
+  },
+  "about": {
+    "label": "Sobre mí",
+    "title": "Desarrollo sitios y trabajo con sistemas en producción",
+    "intro": "Mi experiencia abarca desde páginas institucionales hasta mejoras en sistemas corporativos.",
+    "body": "Empecé a trabajar en la web en 2023, creando y manteniendo páginas institucionales en UCEFF. Actualmente, en Infogen Sistemas, analizo solicitudes, corrijo problemas y entrego mejoras en aplicaciones que usan clientes y equipos internos. Soy graduado en Sistemas de Información y también desarrollo proyectos con React, Next.js, Python y PostgreSQL.",
+    "link": "Ver mi perfil y currículum"
+  },
+  "services": {
+    "label": "Servicios",
+    "title": "Desarrollo lo que tu empresa necesita",
+    "intro": "Puedo crear una página para una campaña, montar el sitio de tu empresa o desarrollar un sistema para organizar el trabajo de tu equipo.",
+    "landing": {
+      "title": "Landing pages",
+      "text": "Creo una página para promocionar una oferta o un servicio y facilitar el contacto de quienes llegan a ella.",
+      "included": [
+        "Diseño para móviles y ordenadores",
+        "Botón de WhatsApp o formulario de contacto",
+        "Publicación en el dominio de la empresa"
+      ]
+    },
+    "sites": {
+      "title": "Sitios institucionales",
+      "text": "Presento tu empresa, sus servicios y la información que tus clientes necesitan antes de ponerse en contacto.",
+      "included": [
+        "Páginas de presentación y servicios",
+        "Datos de contacto y ubicación",
+        "Configuración de dominio y alojamiento"
+      ]
+    },
+    "systems": {
+      "title": "Sistemas a medida",
+      "text": "Desarrollo herramientas para las tareas de tu empresa, como gestionar reservas, registros o listas de verificación.",
+      "included": [
+        "Análisis de la rutina y el alcance",
+        "Interfaz, reglas y almacenamiento de datos",
+        "Publicación y ajustes después de la entrega"
+      ]
+    }
+  },
+  "experience": {
+    "label": "Experiencia",
+    "title": "Mi trayectoria profesional",
+    "intro": "Empecé en el apoyo administrativo, pasé por el soporte y el desarrollo web y hoy trabajo en sistemas corporativos.",
+    "link": "Ver mi trayectoria completa"
+  },
+  "projects": {
+    "label": "Proyectos",
+    "title": "Proyectos destacados",
+    "intro": "Reuní aplicaciones web, proyectos de datos y trabajos desarrollados durante la carrera.",
+    "filters": "Filtrar proyectos por categoría",
+    "categories": {
+      "all": "Todos",
+      "sites": "Sitios y Landing Pages",
+      "systems": "Sistemas Web",
+      "data": "Datos e IA",
+      "academic": "Académicos"
+    },
+    "status": {
+      "public": "Público",
+      "private": "Privado",
+      "development": "En desarrollo"
+    },
+    "visit": "Abrir proyecto",
+    "code": "Ver código",
+    "details": "Ver detalles",
+    "library": "Explorar la biblioteca completa",
+    "empty": "Todavía no he publicado proyectos en esta categoría."
+  },
+  "education": {
+    "label": "Formación",
+    "title": "Formación académica y complementaria",
+    "intro": "Terminé la carrera de Sistemas de Información y una residencia en TIC.",
+    "complete": "Finalizado",
+    "hours": "{{count}} h"
+  },
+  "credentials": {
+    "title": "Cursos y credenciales",
+    "intro": "Las horas indicadas incluyen la residencia en TIC.",
+    "courses": "Formaciones complementarias",
+    "hours": "Horas de formación",
+    "certificate": "Ver certificado"
+  },
+  "testimonials": {
+    "label": "Quienes trabajaron conmigo",
+    "title": "Testimonios y recomendaciones",
+    "intro": "Lee los relatos de quienes han trabajado conmigo.",
+    "link": "Leer la carta completa"
+  },
+  "contact": {
+    "label": "Contacto",
+    "title": "Hablemos",
+    "intro": "Cuéntame por WhatsApp lo que necesita tu empresa. Te responderé con una propuesta de alcance, plazo y precio.",
+    "email": "Correo electrónico"
+  },
+  "carousel": {
+    "group": "Grupo {{current}} de {{total}}",
+    "previous": "Grupo anterior",
+    "next": "Siguiente grupo",
+    "previousTestimonial": "Testimonio anterior",
+    "nextTestimonial": "Siguiente testimonio"
+  }
+}

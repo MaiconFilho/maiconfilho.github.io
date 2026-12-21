@@ -1,0 +1,139 @@
+{
+  "summary": "I work as a mid-level developer on business applications, improving production systems and supporting day-to-day operations. I analyze requests, fix issues, and deliver enhancements. I work with C# .NET Core, SQL Server, and GeneXus, and have experience with React, HTML, and CSS.",
+  "experience": {
+    "current": "Present",
+    "infogen": {
+      "role": "Mid-Level Developer",
+      "text": "I analyze requests, fix issues, and implement improvements in applications used by customers and internal teams. I also handle the Oficial department’s responsibilities, including importing releases and supporting delivery. I work with GeneXus, C# .NET Core, SQL Server, and Git."
+    },
+    "uceff": {
+      "role": "Technical Support and Institutional Web Designer",
+      "text": "I set up learning units, provided first-line technical support, and assisted internal users. I also built and maintained HTML pages for UCEFF’s institutional communications."
+    },
+    "brf": {
+      "role": "Young Apprentice · Administrative Management",
+      "text": "I supported the Controllership team as part of the Young Apprentice program, preparing official correspondence, assisting with administrative tasks, and organizing departmental files."
+    }
+  },
+  "education": {
+    "degree": {
+      "type": "Bachelor’s degree",
+      "title": "Information Systems",
+      "text": "I graduated in {{completion}}. My capstone was InteraMed, a web application for looking up drug interactions recorded in professional leaflets.",
+      "link": "View the InteraMed project"
+    },
+    "residency": {
+      "type": "Additional training",
+      "title": "ICT Residency — Brisa Project",
+      "text": "I completed a residency in Information and Communication Technology at Unoesc Chapecó."
+    },
+    "highSchool": {
+      "title": "High School"
+    }
+  },
+  "courses": {
+    "degree": {
+      "title": "Bachelor’s Degree in Information Systems",
+      "text": "I completed my degree at the Chapecó campus. My capstone project was InteraMed.",
+      "tags": ["Bachelor’s degree"]
+    },
+    "brisa": {
+      "title": "ICT Residency — Brisa Project",
+      "text": "Additional training in Information and Communication Technology.",
+      "tags": [
+        "ICT"
+      ]
+    },
+    "web": {
+      "title": "Web Systems Development",
+      "text": "Training in web application development.",
+      "tags": [
+        "Web development"
+      ]
+    },
+    "pcp": {
+      "title": "Production Planning and Control Assistant",
+      "text": "Training in production planning and control processes.",
+      "tags": [
+        "Planning",
+        "Production control"
+      ]
+    },
+    "informatics": {
+      "title": "Advanced Computing",
+      "text": "Additional training in advanced computing.",
+      "tags": [
+        "Computing"
+      ]
+    }
+  },
+  "skills": {
+    "development": {
+      "title": "Development",
+      "items": [
+        "C# .NET Core",
+        "GeneXus",
+        "APIs",
+        "Business logic",
+        "Application maintenance and enhancement"
+      ]
+    },
+    "frontend": {
+      "title": "Frontend",
+      "items": [
+        "React",
+        "Next.js",
+        "TypeScript",
+        "JavaScript",
+        "HTML",
+        "CSS",
+        "Tailwind CSS",
+        "shadcn/ui",
+        "Bootstrap"
+      ]
+    },
+    "backend": {
+      "title": "Backend",
+      "items": [
+        "Python (FastAPI)",
+        "PHP (CodeIgniter 4 and object-oriented programming)"
+      ]
+    },
+    "database": {
+      "title": "Databases",
+      "items": [
+        "SQL Server",
+        "PostgreSQL",
+        "Supabase",
+        "MySQL",
+        "SQL queries",
+        "Data analysis and updates"
+      ]
+    },
+    "data": {
+      "title": "Data & AI",
+      "items": [
+        "Streamlit",
+        "Predictive models (MLP and Naive Bayes)",
+        "Google Gemini",
+        "Selenium",
+        "OCR"
+      ]
+    },
+    "tools": {
+      "title": "Tools and workflow",
+      "items": [
+        "Git",
+        "GitHub",
+        "Version control",
+        "Requirements analysis",
+        "Vercel",
+        "Postman",
+        "Insomnia",
+        "Figma",
+        "Canva",
+        "Trello"
+      ]
+    }
+  }
+}

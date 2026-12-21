@@ -1,0 +1,106 @@
+{
+  "country": "Brazil",
+  "seo": {
+    "homeTitle": "Websites and custom applications",
+    "imageAlt": "Maicon Filho, websites and custom applications. Emerald MF monogram."
+  },
+  "nav": {
+    "label": "Main navigation",
+    "home": "Back to home"
+  },
+  "shell": {
+    "skip": "Skip to content",
+    "language": "Language",
+    "menu": "Menu",
+    "close": "Close panel",
+    "pages": {
+      "services": "Services",
+      "about": "About",
+      "experience": "Experience",
+      "projects": "Projects",
+      "education": "Education",
+      "contact": "Contact",
+      "home": "Home",
+      "library": "Library",
+      "career": "Career",
+      "recommendations": "Recommendations"
+    },
+    "copyright": "© {{year}} {{name}}. All rights reserved.",
+    "backToTop": "Back to top"
+  },
+  "lab": {
+    "helpLabel": "About {{effect}}",
+    "help": {
+      "sculpture": "The monogram responds to the mouse and touch. Turning this off shows the static logo. With reduced motion, the particles stay still.",
+      "microinteractions": "Adds small movements and transitions to buttons and arrows on hover.",
+      "depth": "Images shift slightly as you scroll. The artwork at the top also follows the mouse.",
+      "constellation": "Shows a network of dots and lines in the background. The network stays still when animations are paused."
+    },
+    "title": "Experience lab",
+    "palettes": "Palettes",
+    "presets": {
+      "original": "Original",
+      "ocean": "Ocean",
+      "ember": "Ember",
+      "forest": "Forest"
+    },
+    "appearance": "Appearance",
+    "primary": "Primary color",
+    "secondary": "Secondary color",
+    "radius": "Corner radius",
+    "motion": "Motion intensity",
+    "interactions": "Interactions",
+    "sculpture": "Interactive 3D sculpture",
+    "microinteractions": "Microinteractions",
+    "depth": "Section depth",
+    "constellation": "Background constellation",
+    "reset": "Restore defaults",
+    "copy": "Copy configuration",
+    "copied": "Configuration copied.",
+    "copyManually": "Select and copy the JSON below.",
+    "configuration": "LAB configuration in JSON"
+  },
+  "accessibility": {
+    "title": "Accessibility",
+    "typography": "Typography",
+    "textSize": "Text size",
+    "lineHeight": "Line spacing",
+    "letterSpacing": "Letter spacing",
+    "display": "Display",
+    "readableFont": "Readable font",
+    "highContrast": "High contrast",
+    "highlightLinks": "Highlight links",
+    "largeCursor": "Large cursor",
+    "strongFocus": "Stronger focus indicator",
+    "pauseMotion": "Pause animations",
+    "readAloud": "Read page aloud",
+    "stopReading": "Stop reading",
+    "speechUnavailable": "Reading aloud is unavailable in this browser.",
+    "speechError": "Reading could not start or continue."
+  },
+  "pages": {
+    "home": {
+      "description": "I’m a software developer with a degree in Information Systems. I build what your business needs, from a website to a custom application."
+    },
+    "library": {
+      "title": "Library",
+      "description": "Projects I’ve built and courses I’ve completed."
+    },
+    "career": {
+      "title": "Career",
+      "description": "My professional experience, education, and technical skills."
+    },
+    "project": {
+      "title": "Project",
+      "description": "Overview, screenshots, and architecture decisions."
+    },
+    "recommendations": {
+      "title": "Recommendations",
+      "description": "Full letters from people who have worked with me."
+    },
+    "notFound": {
+      "title": "Page not found",
+      "description": "Check the address or return to the home page."
+    }
+  }
+}

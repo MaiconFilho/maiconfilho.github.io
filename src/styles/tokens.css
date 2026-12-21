@@ -1,0 +1,98 @@
+:root {
+  color-scheme: dark;
+
+  --canvas: #0b1215;
+  --canvas-raised: #111e22;
+  --black: #000;
+  --white: #fff;
+  --text: #eff8f6;
+  --text-muted: #aebfbe;
+  --accent: #10b981;
+  --accent-secondary: #22d3ee;
+  --accent-text: color-mix(in srgb, var(--accent) 43%, var(--text));
+  --on-accent: var(--black);
+  --accent-hover-tone: var(--white);
+  --accent-hover: color-mix(in srgb, var(--accent) 84%, var(--accent-hover-tone));
+  --ink: #020809;
+  --glass: color-mix(in srgb, var(--canvas-raised) 79%, transparent);
+  --stroke: color-mix(in srgb, var(--text) 16%, transparent);
+  --stroke-control: color-mix(in srgb, var(--text) 38%, transparent);
+  --stroke-strong: color-mix(in srgb, var(--accent) 45%, var(--stroke));
+  --surface-hover: color-mix(in srgb, var(--accent) 11%, var(--canvas-raised));
+  --focus: color-mix(in srgb, var(--accent-secondary) 72%, var(--text));
+  --selection: color-mix(in srgb, var(--accent) 35%, var(--canvas));
+  --shadow-panel: 0 28px 90px color-mix(in srgb, var(--ink) 56%, transparent);
+  --glass-blur: 20px;
+
+  --radius-ui: 28px;
+  --radius-panel: var(--radius-ui);
+  --radius-card: calc(var(--radius-ui) * 0.86);
+  --radius-control: calc(var(--radius-ui) * 0.48);
+  --radius-pill: 999px;
+
+  --font-body: 'Geist Variable', system-ui, sans-serif;
+  --font-readable: Verdana, Tahoma, system-ui, sans-serif;
+  --text-scale: 1;
+  --line-body: 1.65;
+  --line-heading: max(1.03, calc(var(--line-body) - 0.62));
+  --tracking-body: 0em;
+  --tracking-heading: calc(-0.06em + var(--tracking-body));
+  --focus-width: 2px;
+  --focus-offset: 4px;
+
+  --container-width: 76rem;
+  --gutter: clamp(1.15rem, 4vw, 3rem);
+  --section-space: clamp(3.6rem, 8vw, 7rem);
+  --header-height: 4.2rem;
+  --dock-inset: clamp(0.65rem, 2vw, 1.25rem);
+  --dock-dialog-offset: calc(var(--dock-inset) + 3.45rem);
+
+  --motion-level: 1;
+  --motion-intensity: var(--motion-level);
+  --micro-lift: calc(-2px * var(--motion-intensity));
+  --duration-fast: calc(160ms * var(--motion-intensity));
+  --duration-normal: calc(280ms * var(--motion-intensity));
+  --ease-out: cubic-bezier(0.2, 0.65, 0.3, 1);
+}
+
+:root[data-pause-motion] {
+  --motion-intensity: 0;
+}
+
+:root[data-static-controls] {
+  --micro-lift: 0px;
+  --duration-fast: 0ms;
+}
+
+:root[data-readable-font] {
+  --font-body: var(--font-readable);
+}
+
+:root[data-high-contrast] {
+  --canvas: var(--black);
+  --canvas-raised: var(--black);
+  --text: var(--white);
+  --text-muted: var(--white);
+  --accent-text: var(--white);
+  --glass: var(--black);
+  --stroke: var(--white);
+  --stroke-control: var(--white);
+  --stroke-strong: var(--white);
+  --focus: var(--white);
+  --surface-hover: #212121;
+}
+
+:root[data-strong-focus] {
+  --focus-width: 4px;
+  --focus-offset: 5px;
+}
+
+:root[data-large-cursor] {
+  --large-cursor: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='40' height='40' viewBox='0 0 40 40'%3E%3Cpath fill='white' stroke='black' stroke-width='2.5' stroke-linejoin='round' d='M5 3 34 24 22 25 27 35 20 38 15 27 6 34Z'/%3E%3C/svg%3E") 5 3, auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  :root {
+    --motion-intensity: 0;
+  }
+}

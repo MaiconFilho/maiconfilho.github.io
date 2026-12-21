@@ -1,0 +1,60 @@
+{
+  "loading": "Carregando página",
+  "project": {
+    "back": "Voltar à biblioteca",
+    "tabsLabel": "Detalhes do projeto",
+    "tabs": {
+      "overview": "Visão geral",
+      "images": "Imagens",
+      "technical": "Técnico"
+    },
+    "features": "Funcionalidades para o usuário",
+    "architecture": "Decisões de arquitetura",
+    "technologies": "Tecnologias utilizadas",
+    "scope": "Escopo da consulta",
+    "enlarge": "Ampliar imagem",
+    "gallery": "Galeria do projeto",
+    "imageCount": "Imagem {{current}} / {{total}}",
+    "imageAlt": "Imagem {{index}} de {{project}}",
+    "placeholderAlt": "Ilustração provisória {{index}} de {{project}}",
+    "placeholder": "Ilustração provisória",
+    "chooseImage": "Exibir imagem {{index}}",
+    "previousImage": "Imagem anterior",
+    "nextImage": "Próxima imagem",
+    "closeImage": "Fechar imagem"
+  },
+  "library": {
+    "intro": "Pesquise meus projetos e as formações que concluí. Filtre por categoria ou instituição para encontrar o que procura.",
+    "search": "Buscar na biblioteca",
+    "prompt": "Nome, tecnologia ou instituição",
+    "clearSearch": "Limpar busca",
+    "types": "Filtrar por tipo de conteúdo",
+    "all": "Tudo",
+    "projects": "Projetos",
+    "courses": "Cursos",
+    "category": "Categoria",
+    "institution": "Instituição",
+    "anyInstitution": "Todas as instituições",
+    "clear": "Limpar filtros",
+    "results_one": "{{count}} resultado",
+    "results_other": "{{count}} resultados",
+    "empty": "Nenhum resultado para esta busca."
+  },
+  "career": {
+    "label": "Carreira",
+    "download": "Baixar currículo",
+    "downloadPortuguese": "Baixar currículo (PDF em português)",
+    "sections": "Navegação do currículo",
+    "summary": "Resumo profissional",
+    "skills": "Competências técnicas",
+    "experience": "Experiência profissional",
+    "education": "Formação acadêmica",
+    "courses": "Cursos & credenciais"
+  },
+  "recommendations": {
+    "label": "Quem trabalhou comigo",
+    "title": "Recomendações",
+    "intro": "Cartas completas de pessoas que acompanharam meu trabalho.",
+    "contents": "Cartas de recomendação"
+  }
+}

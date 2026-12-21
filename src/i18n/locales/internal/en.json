@@ -1,0 +1,60 @@
+{
+  "loading": "Loading page",
+  "project": {
+    "back": "Back to the library",
+    "tabsLabel": "Project details",
+    "tabs": {
+      "overview": "Overview",
+      "images": "Images",
+      "technical": "Technical"
+    },
+    "features": "What users can do",
+    "architecture": "Architecture decisions",
+    "technologies": "Technologies used",
+    "scope": "Lookup scope",
+    "enlarge": "Enlarge image",
+    "gallery": "Project gallery",
+    "imageCount": "Image {{current}} / {{total}}",
+    "imageAlt": "Image {{index}} of {{project}}",
+    "placeholderAlt": "Placeholder illustration {{index}} for {{project}}",
+    "placeholder": "Placeholder illustration",
+    "chooseImage": "Show image {{index}}",
+    "previousImage": "Previous image",
+    "nextImage": "Next image",
+    "closeImage": "Close image"
+  },
+  "library": {
+    "intro": "Search through my projects and completed courses. Filter by category or institution to find what you’re looking for.",
+    "search": "Search the library",
+    "prompt": "Name, technology, or institution",
+    "clearSearch": "Clear search",
+    "types": "Filter by content type",
+    "all": "All",
+    "projects": "Projects",
+    "courses": "Courses",
+    "category": "Category",
+    "institution": "Institution",
+    "anyInstitution": "All institutions",
+    "clear": "Clear filters",
+    "results_one": "{{count}} result",
+    "results_other": "{{count}} results",
+    "empty": "No results for this search."
+  },
+  "career": {
+    "label": "Career",
+    "download": "Download résumé",
+    "downloadPortuguese": "Download résumé (PDF in Portuguese)",
+    "sections": "Résumé navigation",
+    "summary": "Professional summary",
+    "skills": "Technical skills",
+    "experience": "Professional experience",
+    "education": "Education",
+    "courses": "Courses & credentials"
+  },
+  "recommendations": {
+    "label": "People I’ve worked with",
+    "title": "Recommendations",
+    "intro": "Full letters from people who have worked with me.",
+    "contents": "Recommendation letters"
+  }
+}

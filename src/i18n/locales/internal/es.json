@@ -1,0 +1,60 @@
+{
+  "loading": "Cargando página",
+  "project": {
+    "back": "Volver a la biblioteca",
+    "tabsLabel": "Detalles del proyecto",
+    "tabs": {
+      "overview": "Vista general",
+      "images": "Imágenes",
+      "technical": "Técnico"
+    },
+    "features": "Funciones para el usuario",
+    "architecture": "Decisiones de arquitectura",
+    "technologies": "Tecnologías utilizadas",
+    "scope": "Alcance de la consulta",
+    "enlarge": "Ampliar imagen",
+    "gallery": "Galería del proyecto",
+    "imageCount": "Imagen {{current}} / {{total}}",
+    "imageAlt": "Imagen {{index}} de {{project}}",
+    "placeholderAlt": "Ilustración provisional {{index}} de {{project}}",
+    "placeholder": "Ilustración provisional",
+    "chooseImage": "Mostrar imagen {{index}}",
+    "previousImage": "Imagen anterior",
+    "nextImage": "Imagen siguiente",
+    "closeImage": "Cerrar imagen"
+  },
+  "library": {
+    "intro": "Busca entre mis proyectos y cursos completados. Filtra por categoría o institución para encontrar lo que buscas.",
+    "search": "Buscar en la biblioteca",
+    "prompt": "Nombre, tecnología o institución",
+    "clearSearch": "Borrar búsqueda",
+    "types": "Filtrar por tipo de contenido",
+    "all": "Todo",
+    "projects": "Proyectos",
+    "courses": "Cursos",
+    "category": "Categoría",
+    "institution": "Institución",
+    "anyInstitution": "Todas las instituciones",
+    "clear": "Limpiar filtros",
+    "results_one": "{{count}} resultado",
+    "results_other": "{{count}} resultados",
+    "empty": "No hay resultados para esta búsqueda."
+  },
+  "career": {
+    "label": "Trayectoria",
+    "download": "Descargar currículum",
+    "downloadPortuguese": "Descargar currículum (PDF en portugués)",
+    "sections": "Navegación del currículum",
+    "summary": "Resumen profesional",
+    "skills": "Competencias técnicas",
+    "experience": "Experiencia profesional",
+    "education": "Formación académica",
+    "courses": "Cursos y credenciales"
+  },
+  "recommendations": {
+    "label": "Quienes trabajaron conmigo",
+    "title": "Recomendaciones",
+    "intro": "Cartas completas de personas que han trabajado conmigo.",
+    "contents": "Cartas de recomendación"
+  }
+}
